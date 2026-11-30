@@ -6,3 +6,7 @@ const phone = {
     storage: 256,
     battery: 95
 }
+
+let {brand: br, model : mdl, ...rest} = phone
+
+let copy = {br, mdl, ...rest, price: 2200, color: "white", isAvailable: true}
