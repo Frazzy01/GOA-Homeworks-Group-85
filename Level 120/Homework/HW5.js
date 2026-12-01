@@ -10,9 +10,7 @@ const user = {
 let {name : n, age : a, ...other} = user
 
 let newUser = {
-    n,
-    a,
-    ...other,
+    ...user,
     salary : 3500,
     isEmployed: true
 }
