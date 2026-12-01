@@ -11,6 +11,7 @@ const character = {
 let {name:n, level:lvl, weapons:wp, ...rest} = character
 let [mainWeapon, ...other] = weapons
 let weapons = [mainWeapon, ...other, "Magic Staff"]
+let [o, t, ...idk] = skills
 let skills = [...skills, "Healing"]
 
 
