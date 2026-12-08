@@ -15,7 +15,8 @@ class Character{
 }
 
 class Warrior extends Character{
-    constructor(weapon){
+    constructor(name, health, level, weapon){
+        super(name, health, level)
         this.weapon = weapon
     }
 
@@ -25,7 +26,8 @@ class Warrior extends Character{
 }
 
 class Mage extends Character{
-    constructor(magicType){
+    constructor(name, health, level, magicType){
+        super(name, health, level)
         this.magicType = magicType
     }
 
@@ -35,7 +37,8 @@ class Mage extends Character{
 }
 
 class Archer extends Character{
-    constructor(arrowCount){
+    constructor(name, health, level, arrowCount){
+        super(name, health, level)
         this.arrowCount = arrowCount
     }
 
@@ -43,3 +46,17 @@ class Archer extends Character{
         console.log(`you attacking a opponent with arrow`)
     }
 }
+
+const K0MBLE = new Warrior("Tato", 100, 1, "sword")
+const Frazzy = new Mage("Levan", 100, 999, "fireball")
+
+
+console.log(K0MBLE)
+console.log(Frazzy)
+
+
+K0MBLE.introduce()
+K0MBLE.attack()
+
+Frazzy.introduce()
+Frazzy.castSpell()
