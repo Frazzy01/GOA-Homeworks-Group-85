@@ -43,8 +43,8 @@ class bankAcc{
     }
 }
 
-let oneacc = new bankAcc("Levan", 1, 99999999999999999999999999)
-let twoacc = new bankAcc("Tato", 2, 99999999999999999999999999)
+let oneacc = new bankAcc("Levan", 1)
+let twoacc = new bankAcc("Tato", 2)
 
 oneacc.balance = 9999
 twoacc.balance = 9999
