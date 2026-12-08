@@ -14,7 +14,7 @@ class Student {
     constructor(grade, subject,) {
         this.grade = grade
         this.subject = subject
-    }
+    }LibraryItem
 
     study() {
         console.log(`student study ${this.subject}`)
