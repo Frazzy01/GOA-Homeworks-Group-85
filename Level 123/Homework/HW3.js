@@ -60,8 +60,8 @@ class PremiumAccount extends BankAccount {
             console.log("error")
         } else {
             this.#bonusBalance -= amount
-            cashbackPercent = this.amount * 5 / 100
-            this.#bonusBalance += cashbackPercent
+            this.cashbackPercent = Math.round(amount * 5 / 100)
+            this.#bonusBalance += this.cashbackPercent
         }
     }
 
@@ -75,22 +75,31 @@ class PremiumAccount extends BankAccount {
 
 }   
 
-let nopremiumone = new student("qwerty", 1234, "hero", "WOWWWW", "webdev")
-let nopremiumtwo = new student("idontknowbl", 213, "DASDAS", "noqwerty", "graphicdev")
-let premiumone = new student("idontknowbl", 777, "daaseqw", "LOL", "gamedev")
-let premiumtwo = new student("idontknowbl", 777, "daaseqw", "LOL", "gamedev")
+let nopremiumone = new BankAccount("qwerty", 1234,)
+let nopremiumtwo = new BankAccount("idontknowbl", 213,)
+let premiumone = new PremiumAccount("idontknowbl", 777, 7)
+let premiumtwo = new PremiumAccount("idontknowbl", 777, 10)
 
-oneacc.grade = 50
-twoacc.grade = 20
-threeacc.grade = 70
+nopremiumone.balance = 1000000000000
+nopremiumtwo.balance = 1243635734645
+premiumone.bonusBalance = 12341245
+premiumtwo.bonusBalance = 7356676789
 
-oneacc.age = 15
-twoacc.age = 16
-threeacc.age = 18
+nopremiumone.deposit(500900)
+nopremiumtwo.deposit(209999)
+premiumone.useBonus(7099098)
+premiumtwo.useBonus(709876)
 
-oneacc.addGrade(54)
-twoacc.addGrade(12)
-threeacc.addGrade(23)
-oneacc.showStudentInfo()
-twoacc.showStudentInfo()
-threeacc.showStudentInfo()
+
+nopremiumone.withdraw(54533222)
+nopremiumtwo.withdraw(86765444)
+premiumone.withdraw(12312335)
+premiumtwo.withdraw(33215133)
+
+nopremiumone.showAccountInfo()
+nopremiumtwo.showAccountInfo()
+premiumone.showAccountInfo()
+premiumtwo.showAccountInfo()
+
+
+
