@@ -34,7 +34,6 @@ header {
     justify-content: space-evenly;
     border-bottom: solid lightgreen 2px;
     border-radius: 20px;
-    box-shadow: 0px 3px 30px;
     flex-wrap: wrap;
 }
 
@@ -57,6 +56,16 @@ a {
 
 a:hover {
     color: green;
+}
+
+.LandR {
+    display: flex;
+    gap: 20px
+}
+
+.main {
+    display: flex;
+    gap: 128px;
 }
 
 /* ------------------------------------------------- MAIN*/
@@ -455,7 +464,7 @@ footer {
         height: 400px;
         width: 100%;
     }
-    
+
     .Hackathon {
         display: flex;
         padding: 50px;
@@ -463,6 +472,16 @@ footer {
     }
 
 
+    .main {
+        display: flex;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .LandR {
+        display: flex;
+        gap: 40px
+    }
 }
 
 
@@ -501,8 +520,8 @@ footer {
         align-items: center;
         padding-top: 50px;
     }
-    
-    .Hackathon{
+
+    .Hackathon {
         padding: 25px;
     }
 
