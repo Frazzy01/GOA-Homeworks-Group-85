@@ -58,16 +58,6 @@ a:hover {
     color: green;
 }
 
-.LandR {
-    display: flex;
-    gap: 20px
-}
-
-.main {
-    display: flex;
-    gap: 128px;
-}
-
 /* ------------------------------------------------- MAIN*/
 .hero {
     display: flex;
