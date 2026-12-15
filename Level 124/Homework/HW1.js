@@ -64,14 +64,36 @@ class CargoAirplane extends Airplane {
     }
 
     set currentCargo(i) {
-        if(this.cargoCapacity < i){
+        if (this.cargoCapacity < i) {
             this.cargoCapacity = i
         }
     }
 
-    loadCargo(weight){
-        if(weight < 0){
+    loadCargo(weight) {
+        if (weight <= 0) {
             console.log("error")
+        } else if (weight <= this.cargoCapacity + weight) {
+            console.log('error')
+        } else {
+            this.#currentCargo += weight
         }
+    }
+
+    unloadCargo(weight) {
+        if (weight <= 0) {
+            console.log("error")
+        } else if (weight > this.#currentCargo) {
+            console.log("error")
+        } else {
+            this.#currentCargo -= weight
+        }
+    }
+
+    calculateCargoIncome(pricePerKg) {
+        if (pricePerKg < 0) {
+            console.log("error");
+            return 0;
+        }
+        return this.#currentCargo * pricePerKg;
     }
 }
