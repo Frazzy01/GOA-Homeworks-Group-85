@@ -92,10 +92,10 @@ class LuxuryRoom extends HotelRoom{
         return `${this.roomNumber} ${this.roomType} ${this.floor} ${this.pricePerNight} ${this.isBooked} ${this.hasJacuzzi} ${this.hasBalcony} ${this.#serviceFee}`
     }
 }
-let luxury = new LuxuryRoom(275,'deluxe',12,150,true,false,true,20)
-console.log(luxury.bookRoom())
-console.log(luxury.cancelBooking())
-console.log(luxury.bookRoom(10))
-console.log(luxury.calculateDiscount(10))
-luxury.addLuxuryService('bed breakfast',30)
-console.log(luxury.showLuxuryInfo())
+let qwerty = new LuxuryRoom(275,'deluxe',12,150,true,false,true,20)
+console.log(qwerty.bookRoom())
+console.log(qwerty.cancelBooking())
+console.log(qwerty.bookRoom(10))
+console.log(qwerty.calculateDiscount(10))
+qwerty.addLuxuryService(30)
+console.log(qwerty.showLuxuryInfo())
