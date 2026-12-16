@@ -110,7 +110,7 @@ aside {
 }
 
 .MaterialArts {
-    width: 900px;
+    width: 100%;
     height: 400px;
     display: flex;
     gap: 50px;
@@ -129,9 +129,75 @@ aside {
 
 /* ------------------------------------------------- section 2 */
 
-.example img{
+.example img {
     width: 400px;
     height: 300px;
+}
+
+
+.bestmentors {
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    gap: 50px;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    text-align: center;
+
+}
+
+
+.photos {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+    flex-wrap: wrap;
+}
+
+.mentors {
+    width: 300px;
+    height: 100%;
+}
+
+.two {
+    width: 500px;
+}
+
+.three {
+    height: 500px;
+    width: 400px;
+}
+
+.mentor {
+    width: 500px;
+}
+
+.mentrosdescriptions {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 20px;
+}
+
+/* ------------------------------------------------- ASIDE TWO*/
+
+.MaterialArtss {
+    flex-direction: column;
+    text-align: center;
+    width: 800px;
+    height: 650px;
+    justify-content: center;
+    align-content: center
+}
+
+.MaterialArtss video {
+    width: 800px;
+    border-radius: 80px;
+    padding: 30px;
 }
 
 
@@ -144,6 +210,16 @@ aside {
 
     aside h1 {
         text-align: center;
+    }
+
+    .MaterialArtss {
+        width: 100%;
+
+    }
+
+    .MaterialArtss video {
+        width: 600px;
+        border-radius: 80px;
     }
 }
 
@@ -179,6 +255,41 @@ aside {
         height: 300px;
     }
 
+    .example img {
+        width: 400px;
+        height: 300px;
+    }
+
+
+    .bestmentors {
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+        width: 100%;
+        height: 100%;
+        align-items: center;
+
+    }
+
+    .mentors {
+        width: 300px;
+        height: 100%;
+    }
+
+    .mentrosdescriptions {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        padding: 20px;
+    }
+
+
+    .MaterialArtss video {
+        width: 100%;
+        border-radius: 20px;
+        padding: 50px 0px 0px 0px;
+    }
+
 
 }
 
@@ -188,12 +299,28 @@ aside {
         width: 300px;
     }
 
-    .video h1{
+    .video h1 {
         font-size: 30px;
     }
 
     .MaterialArts img {
         width: 280px;
         height: 230px;
+    }
+
+    .two {
+        width: 300px;
+        height: 100%;
+    }
+
+
+    .three {
+        height: 100%;
+        width: 300px;
+    }
+
+    .mentors {
+        width: 200px;
+        height: 100%;
     }
 }
