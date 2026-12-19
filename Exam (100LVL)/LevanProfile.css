@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: rgb(0, 0, 0);
+    color: lightgreen;
+    font-family: "Cascadia Code", sans-serif;
+}
+
+
+/* ------------------------------------------------- HEADER*/
+
+.ico {
+    width: 60px;
+}
+
+header {
+    display: flex;
+    justify-items: center;
+    align-items: center;
+}
+
+.Navigation ol {
+    width: 80%;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-bottom: solid lightgreen 2px;
+    border-radius: 20px;
+    flex-wrap: wrap;
+}
+
+.Navigation {
+    margin-top: 20px;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap-reverse;
+
+}
+
+a {
+    color: lightgreen;
+    text-shadow: 2px 2px 5px;
+    text-decoration: none;
+
+}
+
+a:hover {
+    color: green;
+}
+
+/* ------------------------------------------------- MAIN*/
+
+.hero {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.profile {
+    display: flex;
+    width: 1000px;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.profileinfo {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    text-shadow: 0px 3px 5px lightgreen;
+}
+
+.names {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.profileinfo button {
+    width: 200px;
+    padding: 12px;
+    border-radius: 24px;
+    color: lightgreen;
+    border: 2px solid lightgreen;
+    background-color: rgb(22, 21, 21);
+    box-shadow: 0px 0px 10px lightgreen;
+}
+
+.profile img {
+    border-radius: 50%;
+    box-shadow: 0px 0px 32px lightgreen;
+}
+
+.example img {
+    width: 450px;
+}
+
+.example {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    padding: 10px;
+
+}
+
+.information {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    text-shadow: 0px 3px 5px lightgreen;
+}
+
+.nohero {
+    display: flex;
+    justify-content: center;
+
+}
+
+#cool {
+    text-align: center;
+    padding: 32px;
+    text-shadow: 0px 3px 5px lightgreen;
+}
+
+/* ------------------------------------------------- FOOTER*/
+
+
+footer {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    padding: 50px;
+}
+
+.social img {
+    width: 50px;
+    height: 50px;
+}
+
+.social {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.firstfoot {
+    width: 100%;
+    height: 100%;
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+.goal {
+    width: 200px;
+}
+
+.secondfoot {
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.list {
+    height: 80%;
+    font-size: 20px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    justify-content: space-around;
+}
+
+.list p {
+    padding-bottom: 20px;
+    font-weight: bolder;
+    text-shadow: 2px 2px 5px;
+
+}
+
+
+
+@media(max-width:1450px) {
+    .example {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        justify-items: center;
+        padding: 10px;
+        gap: 24px;
+    }
+
+    .one {
+        grid-column: 1/ span 2;
+        grid-row: 1;
+    }
+
+    .two {
+        grid-column: 2/ span 2;
+        grid-row: 2;
+    }
+
+    .three {
+        grid-column: 3/ span 2;
+        grid-row: 1;
+    }
+}
+
+@media(max-width:1450px) {
+    .example {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        justify-items: center;
+        padding: 10px;
+        gap: 24px;
+    }
+
+    .one {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .two {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .three {
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    .example img {
+        width: 100%;
+    }
+}
+
+@media(max-width: 650px) {
+    .Navigation {
+        height: 100%;
+        padding: 10px 30px;
+    }
+
+    .Navigation ol {
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+        border-bottom: solid lightgreen 2px;
+        padding-bottom: 10px;
+    }
+
+    .Navigation ol li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .profile {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .profileinfo {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        align-items: center;
+    }
+
+    .profile img {
+        width: 150px;
+    }
+
+    footer {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .secondfoot {
+        height: 400px;
+        width: 100%;
+    }
+
+}
+
+
+@media(max-width: 500px) {}

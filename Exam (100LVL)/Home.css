@@ -272,6 +272,12 @@ a:hover {
     gap: 20px;
 }
 
+.profile button{
+    border-radius: 50%;
+    border: none;
+    background-color: rgb(15, 15, 15);
+}
+
 .profile p {
     align-content: center;
 }
