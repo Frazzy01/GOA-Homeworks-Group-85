@@ -8,11 +8,11 @@
 
 
 body {
+    height: 100vh;
     background-color: black;
     color: lightgreen;
     font-family: "Cascadia Code", sans-serif;
 }
-
 
 /* ------------------------------------------------- HEADER*/
 
@@ -79,8 +79,7 @@ a:hover {
     display: flex;
     justify-self: center;
     justify-content: space-evenly;
-    background-position: center;
-    background-size: contain ;
+    text-shadow: 0px 0px 15dpx lime;
 }
 
 .nikakeshelava {
@@ -98,12 +97,6 @@ a:hover {
     text-align: center;
 }
 
-.Goal-Oriented-Academy p, h1{
-    background-color: black;
-    padding: 20px;
-    border-radius: 20px;
-}
-
 /* ------------------------------------------------- SECTION 2*/
 
 .lessons {
@@ -113,12 +106,12 @@ a:hover {
 .language {
     background-color: rgb(15, 15, 15);
     width: 100%;
-    height: 100%;
-    padding-bottom: 50px;
+    height: 500px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     justify-items: center;
-    background: url(./IMG/49470-459459129_medium.gif);
+    align-items: center;
+    background: url(./IMG/229727_medium.gif);
     background-position: center;
     background-size: contain;
 
@@ -127,7 +120,6 @@ a:hover {
 .card {
     width: 300px;
     gap: 20px;
-    height: 350px;
     border: 2px solid lightgreen;
     border-radius: 20px;
     align-items: center;
@@ -206,11 +198,11 @@ a:hover {
     display: flex;
     justify-content: center;
     align-content: center;
-    height: 100px;
     text-align: center;
     font-size: 24px;
-    grid-column: 1/span 4;
-    text-shadow: 0px 0px 24px lime;
+    text-shadow: 0px 0px 5px lime;
+    padding: 20px;
+    background-color: black;
 }
 
 /* ------------------------------------------------- SECTION 3*/
@@ -219,6 +211,7 @@ a:hover {
     display: flex;
     padding: 100px;
     column-gap: 150px;
+    text-shadow: 0px 0px 10px lime;
 }
 
 .events {
@@ -246,10 +239,12 @@ a:hover {
 /* ------------------------------------------------- SECTION 4*/
 
 .comment {
-    background-color: rgb(15, 15, 15);
     width: 100%;
     height: 100%;
     padding: 20px;
+    background: url(./IMG/229727_medium.gif);
+    background-position: center;
+    background-size: cover;
 }
 
 .comment h2 {
@@ -279,7 +274,8 @@ a:hover {
 
 .comm {
     padding: 20px;
-    box-shadow: 2px 2px 20px
+    box-shadow: 2px 2px 20px lime;
+    background-color: black;
 }
 
 .profile {
@@ -312,13 +308,15 @@ a:hover {
 /* ------------------------------------------------- FOOTER*/
 
 
+
 footer {
     display: flex;
     justify-content: space-evenly;
     background-color: black;
     width: 100%;
     height: 100%;
-    padding: 50px;
+    padding: 10px;
+
 }
 
 .social img {
@@ -328,7 +326,6 @@ footer {
 
 .social {
     width: 100%;
-    height: 100%;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -342,6 +339,7 @@ footer {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    justify-content: center;
 
 }
 
@@ -357,7 +355,7 @@ footer {
 }
 
 .list {
-    height: 80%;
+    gap: 20px;
     font-size: 20px;
     list-style: none;
     display: flex;
@@ -373,6 +371,7 @@ footer {
     text-shadow: 2px 2px 5px;
 
 }
+
 
 
 
@@ -420,6 +419,15 @@ footer {
         align-items: center;
         gap: 10px;
         padding-top: 100px;
+    }
+
+    .language {
+        height: 100%;
+
+    }
+
+    .Goal-Oriented-Academy {
+        height: 100%;
     }
 }
 

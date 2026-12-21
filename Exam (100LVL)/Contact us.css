@@ -8,9 +8,13 @@
 
 
 body {
+    height: 100vh;
     background-color: black;
     color: lightgreen;
     font-family: "Cascadia Code", sans-serif;
+    background: url(./IMG/140151-865442951_medium.gif);
+    background-position: center;
+    background-size: cover;
 }
 
 
@@ -108,13 +112,15 @@ section div h1 {
 /* ------------------------------------------------- FOOTER*/
 
 
+
 footer {
     display: flex;
     justify-content: space-evenly;
     background-color: black;
     width: 100%;
     height: 100%;
-    padding: 50px;
+    padding: 10px;
+
 }
 
 .social img {
@@ -124,7 +130,6 @@ footer {
 
 .social {
     width: 100%;
-    height: 100%;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -138,6 +143,7 @@ footer {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    justify-content: center;
 
 }
 
@@ -153,7 +159,7 @@ footer {
 }
 
 .list {
-    height: 80%;
+    gap: 20px;
     font-size: 20px;
     list-style: none;
     display: flex;
@@ -169,6 +175,7 @@ footer {
     text-shadow: 2px 2px 5px;
 
 }
+
 
 
 
@@ -220,7 +227,7 @@ footer {
 
 
 @media(max-width: 500px) {
-    section img{
+    section img {
         width: 100%;
     }
 }

@@ -8,6 +8,7 @@
 
 
 body {
+    height: 100vh;
     background-color: black;
     color: lightgreen;
     font-family: "Cascadia Code", sans-serif;
@@ -74,9 +75,10 @@ a:hover {
     font-size: 24px;
 }
 
-img {
+.imggg {
     width: 300px;
     height: 300px;
+    box-shadow: 0px 0px 10px lightgreen;
 }
 
 .sectiontwo {
@@ -91,22 +93,27 @@ img {
     text-shadow: 0px 0px 10px#060;
     border-bottom: 2px solid #060;
     border-top: 2px solid #060;
+    background: url(./IMG/229727_medium.gif);
+    background-position: center;
+    background-size: cover;
+    text-shadow: 0px 0px 24px lightgreen;
+    box-shadow: 0px 0px 24px lightgreen;
 
 }
 
-.sectiontwo img{
+.sectiontwo img {
     border-radius: 20px;
 
 }
 
-.sectiontwo h1{
+.sectiontwo h1 {
     font-size: 32px;
-    
+
 }
 
-.sectiontwo p{
+.sectiontwo p {
     font-size: 24px;
-    
+
 }
 
 
@@ -119,8 +126,8 @@ img {
     font-size: 24px;
 }
 
-
 /* ------------------------------------------------- FOOTER*/
+
 
 
 footer {
@@ -129,7 +136,8 @@ footer {
     background-color: black;
     width: 100%;
     height: 100%;
-    padding: 50px;
+    padding: 10px;
+
 }
 
 .social img {
@@ -139,7 +147,6 @@ footer {
 
 .social {
     width: 100%;
-    height: 100%;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -153,12 +160,12 @@ footer {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    justify-content: center;
 
 }
 
 .goal {
     width: 200px;
-    height: 142px;
 }
 
 .secondfoot {
@@ -169,7 +176,7 @@ footer {
 }
 
 .list {
-    height: 80%;
+    gap: 20px;
     font-size: 20px;
     list-style: none;
     display: flex;
@@ -292,11 +299,8 @@ footer {
         width: 100%;
     }
 
-    span{
+    span {
         display: none;
     }
 
 }
-
-
-@media(max-width: 500px) {}
